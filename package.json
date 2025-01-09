@@ -6,7 +6,7 @@
   },
   "scripts": {
     "build": "tsc",
-    "watch": "tsc -w", 
+    "watch": "tsc -w",
     "test": "jest",
     "cdk": "cdk"
   },
@@ -31,7 +31,11 @@
     "@aws-sdk/lib-dynamodb": "^3.511.0"
   },
   "packages": {
-    "include": ["packages/*"],
-    "exclude": ["packages/*/test/**"]
+    "include": [
+      "packages/*"
+    ],
+    "exclude": [
+      "packages/*/test/**"
+    ]
   }
 }

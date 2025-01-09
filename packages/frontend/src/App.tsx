@@ -1,11 +1,11 @@
-import { Container, Nav, Navbar, Button } from 'react-bootstrap';
+import { Container, Nav, Navbar, Button } from "react-bootstrap";
 
 function App() {
   return (
     <>
       <Navbar bg="dark" variant="dark" expand="lg">
         <Container fluid>
-          <Navbar.Brand href="#home">Your App</Navbar.Brand>
+          <Navbar.Brand href="#home">Nile</Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="me-auto">
@@ -17,8 +17,7 @@ function App() {
       </Navbar>
 
       <Container fluid className="mt-4">
-        <h1>Welcome to Your App</h1>
-        <Button variant="primary">Click me</Button>
+        <h1>Welcome to Nile online store</h1>
       </Container>
     </>
   );
